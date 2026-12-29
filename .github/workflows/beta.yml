@@ -36,6 +36,11 @@ jobs:
           zip -r ../dist/packages/plg_ra_delivery.zip .
           cd ..
 
+          # plg_task_ra_delivery
+          cd plg_task_ra_delivery
+          zip -r ../dist/packages/plg_task_ra_delivery.zip .
+          cd ..
+
       - name: Build package zip
         run: |
           VERSION=${{ steps.version.outputs.VERSION }}
@@ -46,6 +51,7 @@ jobs:
           mkdir -p dist/pkg/packages
           cp dist/packages/com_ra_delivery.zip dist/pkg/packages/
           cp dist/packages/plg_ra_delivery.zip dist/pkg/packages/
+          cp dist/packages/plg_task_ra_delivery.zip dist/pkg/packages/
 
           cd dist/pkg
           zip -r ../pkg_ra_delivery-${VERSION}-beta.zip .

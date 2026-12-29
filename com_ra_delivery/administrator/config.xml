@@ -62,7 +62,7 @@
             name="note1" 
             type="note" 
             showon="polling_enabled:1"
-            label="You must set up a scheduled Task: php joomla.php ra_delivery:pollactivity"
+            label="Set up a scheduled task in System &gt; Scheduled Tasks: RA Delivery - Poll activity"
         />
         <field
             name="polling_enabled"

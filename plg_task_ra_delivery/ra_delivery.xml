@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<extension type="plugin" group="task" method="upgrade">
+    <name>plg_task_ra_delivery</name>
+    <author>Ramblers Tools</author>
+    <creationDate>2026-12-29</creationDate>
+    <copyright>2026 Ramblers Tools</copyright>
+    <license>GNU General Public License version 3 or later; see LICENSE.txt</license>
+    <authorEmail>support@ramblers.tools</authorEmail>
+    <authorUrl>https://ramblers.tools</authorUrl>
+    <version>1.0.0</version>
+    <description>PLG_TASK_RA_DELIVERY_XML_DESCRIPTION</description>
+    <namespace path="src">Ramblers\Plugin\Task\Ra_delivery</namespace>
+    <files>
+        <folder plugin="ra_delivery">services</folder>
+        <folder>src</folder>
+        <folder>language</folder>
+    </files>
+    <languages folder="language">
+        <language tag="en-GB">en-GB/plg_task_ra_delivery.ini</language>
+        <language tag="en-GB">en-GB/plg_task_ra_delivery.sys.ini</language>
+    </languages>
+</extension>
