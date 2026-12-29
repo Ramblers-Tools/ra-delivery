@@ -9,11 +9,12 @@
     <authorEmail>support@ramblers.tools</authorEmail>
     <authorUrl>https://ramblers.tools</authorUrl>
     <version>1.0.17-dev</version>
-    <description>Installs the RA Delivery component and console plugin for Ramblers groups</description>
+    <description>Installs the RA Delivery component, console plugin, and scheduled-task plugin for Ramblers groups</description>
     <changelogurl>https://raw.githubusercontent.com/Ramblers-Tools/ra-delivery/main/changelog.xml</changelogurl>
     <files folder="packages">
         <file type="component" id="com_ra_delivery">com_ra_delivery.zip</file>
         <file type="plugin" id="plg_ra_delivery" group="console">plg_ra_delivery.zip</file>
+        <file type="plugin" id="plg_task_ra_delivery" group="task">plg_task_ra_delivery.zip</file>
     </files>
     <updateservers>
         <server type="extension" name="RA Delivery Update Server">https://raw.githubusercontent.com/Ramblers-Tools/ra-delivery/main/updates/pkg_ra_delivery.xml</server>
