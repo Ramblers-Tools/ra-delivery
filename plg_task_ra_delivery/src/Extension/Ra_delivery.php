@@ -5,6 +5,7 @@ namespace Ramblers\Plugin\Task\Ra_delivery\Extension;
 \defined('_JEXEC') or die;
 
 use Joomla\CMS\Component\ComponentHelper;
+use Joomla\CMS\Factory;
 use Joomla\CMS\Plugin\CMSPlugin;
 use Joomla\Component\Scheduler\Administrator\Event\ExecuteTaskEvent;
 use Joomla\Component\Scheduler\Administrator\Task\Status;
@@ -44,7 +45,7 @@ final class Ra_delivery extends CMSPlugin implements SubscriberInterface {
         $result = $helper->pollConfiguredEvents();
 
         foreach ($helper->getMessages() as $message) {
-            $this->logTask($message);
+            $this->logTask('Task: ' . $message);
         }
 
         if ($result === false) {
@@ -53,8 +54,8 @@ final class Ra_delivery extends CMSPlugin implements SubscriberInterface {
             return Status::KNOCKOUT;
         }
 
-        $this->logTask('Delivery activity poll complete');
-
+        $message = 'Delivery activity poll completed successfully';
+        $this->logTask($message);
         return Status::OK;
     }
 }
